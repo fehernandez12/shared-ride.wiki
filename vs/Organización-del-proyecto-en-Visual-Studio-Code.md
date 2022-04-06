@@ -3,7 +3,7 @@ Actualmente usamos Visual Studio Code como IDE de desarrollo.
 
 A continuación se muestra una imagen del proyecto en Code:
 
- ![](../img/estructura-carpetas.png)
+ ![](images/estructura-carpetas.png)
 
  Se observa que la solución está organizada en varios directorios, con varios archivos con finalidades específicas. A continuación se explica el contenido de cada una de ellos:
 
@@ -11,13 +11,13 @@ A continuación se muestra una imagen del proyecto en Code:
  En este directorio se encuentran almacenadas las variables de entorno para ser utilizadas en los ambientes de desarrollo.
 
 ## 02. ./compose
- ![](../img/carpeta-compose.png)
+ ![](images/carpeta-compose.png)
 
 En este directorio se encuentran los archivos de configuración y ejecución para los contenedores de los componentes de la aplicación.
 
 ## 03. ./config
 
- ![](../img/carpeta-config.png)
+ ![](images/carpeta-config.png)
  
  En este directorio se encuentran los archivos principales de configuración de Django, separados en dos módulos:
 
@@ -34,11 +34,11 @@ En este directorio se encuentran los archivos de configuración y ejecución par
 ## 04. ./cride
 En este directorio se encuentra el núcleo principal de la aplicación. Contiene los módulos (*apps*) que a su vez contienen las reglas de negocio que la aplicación debe cumplir, aquí es dónde se procesan los datos pasados a través de peticiones desde el frontend, integraciones, etc. Con esto en mente, la aplicación Shared Ride se compone de tres apps: __circles__, __rides__ y __users__; así como de un módulo de tareas asíncronas (__taskapp__), un directorio con la plantilla de correo electrónico (__templates__) y un módulo de utilidades (__utils__).
 
-![](../img/carpeta-cride.png)
+![](images/carpeta-cride.png)
 
 ### __App de Círculos (*circles*)__: Un círculo es un grupo privado en el cual los miembros toman y ofrecen viajes (*rides*). Para unirse a un círculo, los usuarios deben recibir un código de invitación único de un miembro ya existente.
 
-![](../img/circles.png)
+![](images/circles.png)
 
  Esta app se compone de los siguientes módulos: 
 
@@ -55,7 +55,7 @@ En este directorio se encuentra el núcleo principal de la aplicación. Contiene
 
 ### __App de Rides__: Un Ride es un viaje ofrecido por un usuario miembro de un círculo dentro del mismo.
 
-![](../img/rides.png)
+![](images/rides.png)
 
  Esta app se compone de los siguientes módulos: 
 
@@ -69,7 +69,7 @@ En este directorio se encuentra el núcleo principal de la aplicación. Contiene
 
 ### __App de Usuarios__
 
-![](../img/users.png)
+![](images/users.png)
 
 Esta app se compone de los siguientes módulos:
 
@@ -83,13 +83,13 @@ Esta app se compone de los siguientes módulos:
 
 ### __Módulo ``taskapp``__: Gestor de tareas asíncronas.
 
-![](../img/taskapp.png)
+![](images/taskapp.png)
 
 Este módulo contiene dos componentes: El archivo ``celery.py`` que inicializa la configuración de la cola de tareas Celery, y el archivo ``tasks.py``, que contiene las tareas que van a ser ejecutadas por la misma.
 
 ### __Módulo ``utils``__: Utilidades para la aplicación en general.
 
-![](../img/utils.png)
+![](images/utils.png)
 
 Este módulo contiene una sola definición de clase:
 
