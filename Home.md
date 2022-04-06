@@ -1,1 +1,12 @@
-Welcome to the shared-ride wiki!
+# Especificaciones de Arquitectura - Shared Ride.
+
+ ![](img/SharedRide1.png)
+
+En este documento, se explica la arquitectura de desarrollo de la aplicación Shared Ride.
+
+## Índice de temas
+* [Stack tecnológico](Stack-Tecnológico)
+* [Diseño de arquitectura](Diseño-de-Arquitectura)
+* [Organización del proyecto en Visual Studio Code](Organización-del-proyecto-en-Visual-Studio-Code)
+* [Gestión del código fuente del proyecto con Gitflow](Gestión-del-código-fuente-del-proyecto-con-Gitflow)
+* [Modelado de la aplicación](Modelado-de-la-Aplicación)
