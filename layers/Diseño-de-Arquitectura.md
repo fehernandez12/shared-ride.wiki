@@ -1,7 +1,7 @@
 # Arquitectura de Shared Ride
 En el siguiente diagrama, se muestra en forma simplificada, el diseño de arquitectura de la aplicación Shared Ride.
 
-![](../img/diagrama-arquitectura.png)
+![](images/diagrama-arquitectura.png)
 
 A continuación se describen cada uno de los contenedores que se muestran en la figura anterior:
 
