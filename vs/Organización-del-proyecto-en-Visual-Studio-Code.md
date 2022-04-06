@@ -21,9 +21,9 @@ En este directorio se encuentran los archivos de configuración y ejecución par
  
  En este directorio se encuentran los archivos principales de configuración de Django, separados en dos módulos:
 
- * Módulo *config.urls*: Contiene la configuración global de las URLs creadas para el backend de la aplicación.
+ * Módulo ``config.urls``: Contiene la configuración global de las URLs creadas para el backend de la aplicación.
 
- * Módulo *config.wsgi*: En este módulo se encuentra el punto de entrada de la aplicación WSGI utilizada tanto por el servidor de desarrollo de Django, como por los despliegues WSGI en producción. Expone una variable a nivel del módulo denominada ``application``. Los comandos ``runserver`` y ``runfcgi`` de Django encuentran esta aplicación por medio de la variable de configuración global ``WSGI_APPLICATION``.
+ * Módulo ``config.wsgi``: En este módulo se encuentra el punto de entrada de la aplicación WSGI utilizada tanto por el servidor de desarrollo de Django, como por los despliegues WSGI en producción. Expone una variable a nivel del módulo denominada ``application``. Los comandos ``runserver`` y ``runfcgi`` de Django encuentran esta aplicación por medio de la variable de configuración global ``WSGI_APPLICATION``.
 
  * Módulo *config.settings*: Contiene las variables de configuración globales de la aplicación. Se compone de tres archivos:
  > * ``base.py`` contiene las variables base, que son comunes para todos los ambientes.
