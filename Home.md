@@ -1,6 +1,6 @@
 # Especificaciones de Arquitectura - Shared Ride.
 
- ![](/images/SharedRide1.png)
+ ![](images/SharedRide1.png)
 
 En este documento, se explica la arquitectura de desarrollo de la aplicación Shared Ride.
 
