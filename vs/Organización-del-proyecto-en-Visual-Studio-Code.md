@@ -25,7 +25,7 @@ En este directorio se encuentran los archivos de configuración y ejecución par
 
  * Módulo ``config.wsgi``: En este módulo se encuentra el punto de entrada de la aplicación WSGI utilizada tanto por el servidor de desarrollo de Django, como por los despliegues WSGI en producción. Expone una variable a nivel del módulo denominada ``application``. Los comandos ``runserver`` y ``runfcgi`` de Django encuentran esta aplicación por medio de la variable de configuración global ``WSGI_APPLICATION``.
 
- * Módulo *config.settings*: Contiene las variables de configuración globales de la aplicación. Se compone de tres archivos:
+ * Módulo ``config.settings``: Contiene las variables de configuración globales de la aplicación. Se compone de tres archivos:
  > * ``base.py`` contiene las variables base, que son comunes para todos los ambientes.
  > * ``local.py`` contiene las variables que permiten la ejecución local en ambientes de desarrollo.
  > * ``production.py`` contiene las variables para la ejecución de la aplicación en ambientes de producción.
