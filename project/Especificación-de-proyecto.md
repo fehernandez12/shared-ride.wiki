@@ -10,16 +10,29 @@ Desarrollar una aplicación nativa que permita la gestión de viajes en automóv
 > * Realizar testing a la aplicación mediante pruebas unitarias incluidas en el código fuente.
 
 ## Requerimientos Funcionales
-> * El sistema debe permitir crear círculos que serán las comunidades que participarán en el proceso de carpooling.
-> * El sistema solo puede permitir el ingreso de usuarios dentro de los círculos con un código de invitación único generado por un miembro ya existente.
-> * El sistema debe permitir el registro usuarios sin que estar vinculado a un círculo específico.
+> * El sistema debe permitir el registro usuarios sin estar vinculado a un círculo específico.
 > * El sistema debe realizar el envío automático de un correo de verificación en el momento en que se crea una cuenta nueva.
 > * El sistema debe verificar las cuentas creadas utilizando un token único para cada cuenta.
+> * El sistema debe permitir el log in de los usuarios con su username y password.
 > * El sistema debe permitir que los usuarios visualicen la información de sus perfiles.
 > * El sistema debe permitir que los usuarios actualicen la información de sus perfiles.
+> * El sistema debe listar todos los círculos, incluyendo opciones de filtrado y búsqueda.
+> * El sistema debe permitir crear círculos.
+> * El sistema debe permitir la visualización de los detalles de un círculo.
+> * El sistema debe permitir que los administradores de un círculo actualicen los datos del mismo.
+> * El sistema debe listar los miembros de un círculo.
+> * El sistema solo puede permitir el ingreso de usuarios dentro de los círculos con un código de invitación único generado por un miembro ya existente.
+> * El sistema debe mostrar los detalles de los miembros de un círculo.
+> * El sistema debe permitir a los administradores de los círculos eliminar miembros del mismo.
+> * El sistema debe permitir la generación de códigos únicos de invitación a los miembros de un círculo.
 > * El sistema debe mostrar la calificación de cada uno de los usuarios con base a la interacción con círculos y rides realizados.
-> * Los usuarios deben registrarse en el sistema para acceder a cualquier módulo que se encuentre en la aplicación.
 > * El sistema debe poder listar los rides realizados y guardados.
+> * El sistema debe permitir la creación de rides nuevos en un círculo.
+> * El sistema debe permitir a los miembros de un círculo unirse a un ride.
+> * El sistema debe permitir calificar un ride.
+> * El sistema debe enviar un recordatorio a los usuarios para calificar los rides tomados.
+> * El sistema debe permitir a sus administradores descargar un CSV con los usuarios con mejores calificaciones.
+> * El sistema debe enviar un reporte mensual a los adminstradores de la actividad del mismo.
 
 ## Requerimientos no Funcionales
 > * Para el desarrollo de la aplicación se hará uso de una base de datos relacional.
@@ -35,3 +48,6 @@ Desarrollar una aplicación nativa que permita la gestión de viajes en automóv
 ## Casos de uso
 ### Módulo de usuarios
 ![](images/casos-usuarios.png)
+
+### Módulo de círculos
+![](images/casos-circulos.jpeg)
