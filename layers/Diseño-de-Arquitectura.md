@@ -19,7 +19,7 @@ La implementación de la aplicación se presenta como un *Web Service*, bajo el 
 > * Concurrencia. La aplicación es completamente escalable de manera horizontal. Solo basta con levantar otro contenedor o instancia.
 > * Desechabilidad. La aplicación se puede detener, y detener todos sus recursos, así como encenderlos. 
 > * Paridad entre entornos. Los entornos de desarrollo y producción son lo más similar posible.
-> * Logs. Los logs son hilos de eventos.
+> * Logs. Los logs son hilos de eventos. La aplicación no realiza enrutamiento ni almacenamiento de su hilo de salida. No se escriben o manejan archivos de log, pues cada proceso escribe su propio hilo de eventos a ``stdout``.
 > * Procesos administrativos. Las tareas adminitrativas no están en la app y se realizan de manera independiente.
 
 ![](images/diagrama-arquitectura.png)
