@@ -51,3 +51,6 @@ Desarrollar una aplicación nativa que permita la gestión de viajes en automóv
 
 ### Módulo de círculos
 ![](images/casos-modulo-circulos.jpeg)
+
+### Módulo de rides
+![](images/casos-rides.jpeg)
