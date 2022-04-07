@@ -13,6 +13,10 @@ Desarrollar una aplicación nativa que permita la gestión de viajes en automóv
 > * El sistema debe permitir crear círculos que serán las comunidades que participarán en el proceso de carpooling.
 > * El sistema solo puede permitir el ingreso de usuarios dentro de los círculos con un código de invitación único generado por un miembro ya existente.
 > * El sistema debe permitir el registro usuarios sin que estar vinculado a un círculo específico.
+> * El sistema debe realizar el envío automático de un correo de verificación en el momento en que se crea una cuenta nueva.
+> * El sistema debe verificar las cuentas creadas utilizando un token único para cada cuenta.
+> * El sistema debe permitir que los usuarios visualicen la información de sus perfiles.
+> * El sistema debe permitir que los usuarios actualicen la información de sus perfiles.
 > * El sistema debe mostrar la calificación de cada uno de los usuarios con base a la interacción con círculos y rides realizados.
 > * Los usuarios deben registrarse en el sistema para acceder a cualquier módulo que se encuentre en la aplicación.
 > * El sistema debe poder listar los rides realizados y guardados.
@@ -27,3 +31,7 @@ Desarrollar una aplicación nativa que permita la gestión de viajes en automóv
 > * El sistema debe disponer de una buena documentación que permita realizar operaciones de mantenimiento con el menor esfuerzo posible.
 > * La aplicación móvil deberá garantizar un buen manejo en cuanto al acceso concurrente de usuarios, por lo que deberá contar con una arquitectura de servidor que permita la ampliación de los recursos de cómputo con base a la cantidad de usuarios realizando peticiones al servidor.
 > * La aplicación web debe ser responsive y la nativa debe estar enfocada a sistemas operativos Android y iOS.
+
+## Casos de uso
+### Módulo de usuarios
+![](images/casos-usuarios.png)
