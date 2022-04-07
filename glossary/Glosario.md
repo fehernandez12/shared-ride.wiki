@@ -1,6 +1,9 @@
 # Glosario de la aplicación
 
 ## Terminología general
+### CRUD (Cread, Read, Update, Delete)
+La creación, lectura, actualización y eliminación son las cuatro operaciones básicas del almacenamiento persistente. Respectivamente, son mapeadas con las sentencias ``INSERT``, ``SELECT``, ``UPDATE`` y ``DELETE`` en SQL.
+
 ### REST (Representational state transfer)
 Definición de arquitectura que enfatiza la escalabilidad de las interacciones entre componentes, las interfaces uniformes, el despliegue independiente de componentes y la creación de arquitecturas que faciliten el cacheo de componentes para reducir la latencia, mejorar la seguridad y encapsular sistemas antiguos.
 
@@ -8,6 +11,9 @@ Consiste en una serie de guías y recomendaciones para la creación de APIs web 
 
 ### Slug
 Una etiqueta corta para un objeto, que contiene solamente números, letras, guiones bajos o guiones. Generalmente se utilizan en URLs. Por ejemplo, el slug de ``Shared Ride`` sería ``shared-ride``.
+
+### STDOUT
+La salida estándar es un concepto propio de los sitemas operativos UNIX. Está constituida por un hilo sobre el cual un programa escribe sus datos de salida. El programa solicita la transferencia de datos con la operación *write*. 
 
 ## Terminología específica
 ### Círculo
