@@ -5,6 +5,7 @@
 En este documento, se explica la arquitectura de desarrollo de la aplicación Shared Ride.
 
 ## Índice de temas
+* [Especificaciones del proyecto](Especificacion-de-proyecto)
 * [Stack tecnológico](Stack-Tecnológico)
 * [Diseño de arquitectura](Diseño-de-Arquitectura)
 * [Organización del proyecto en Visual Studio Code](Organización-del-proyecto-en-Visual-Studio-Code)
