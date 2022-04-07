@@ -23,7 +23,7 @@ Adicionalmente, las siguientes recomendaciones:
 ### Entender con claridad los conceptos fundamentales del desarrollo web
 > * Modelos de arquitectura cliente-servidor
 > * Protocolos de internet, en especial HTTP
-> * Diferencias entre BAck-end y Front-end
+> * Diferencias entre Back-end y Front-end
 
 ### Django
 > * Ciclo de vida de una petición.
