@@ -13,7 +13,7 @@ Consiste en una serie de guías y recomendaciones para la creación de APIs web 
 Una etiqueta corta para un objeto, que contiene solamente números, letras, guiones bajos o guiones. Generalmente se utilizan en URLs. Por ejemplo, el slug de ``Shared Ride`` sería ``shared-ride``.
 
 ### STDOUT
-La salida estándar es un concepto propio de los sitemas operativos UNIX. Está constituida por un hilo sobre el cual un programa escribe sus datos de salida. El programa solicita la transferencia de datos con la operación *write*. 
+La salida estándar es un concepto propio de los sistemas operativos UNIX. Está constituida por un hilo sobre el cual un programa escribe sus datos de salida. El programa solicita la transferencia de datos con la operación *write*. 
 
 ## Terminología específica
 ### Círculo
